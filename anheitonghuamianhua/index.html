@@ -1,0 +1,855 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暗黑童话棉花糖笔趣阁_暗黑童话棉花糖笔趣阁免费阅读_暗黑童话棉花糖笔趣阁小说大全</title>
+<meta name="description" content="暗黑童话棉花糖笔趣阁，专注暗黑童话棉花糖笔趣阁小说免费阅读，收录暗黑童话棉花糖笔趣阁最新章节与点评，读暗黑童话棉花糖笔趣阁就在笔趣阁。">
+<meta name="keywords" content="暗黑童话棉花糖笔趣阁,暗黑童话棉花糖笔趣阁小说,暗黑童话棉花糖笔趣阁免费阅读">
+<meta name="theme-color" content="#2a1f45">
+<meta property="og:title" content="暗黑童话棉花糖笔趣阁_暗黑童话棉花糖笔趣阁免费阅读">
+<meta property="og:description" content="暗黑童话棉花糖笔趣阁免费阅读平台，收录暗黑童话棉花糖笔趣阁全本与连载章节，阅读体验清爽纯净。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1d1830;
+  --ink-2:#3b3355;
+  --muted:#6c6488;
+  --bg:#f5f3fb;
+  --panel:#ffffff;
+  --line:#e2ddf0;
+  --brand:#6d4bd8;
+  --brand-2:#9b6bf0;
+  --accent:#e2608f;
+  --gold:#f0b429;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(45,28,90,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.3;letter-spacing:.2px}
+h2{font-size:clamp(1.45rem,2.6vw,2.1rem);margin:0 0 .6em}
+h3{font-size:clamp(1.1rem,1.6vw,1.28rem);margin:0 0 .5em}
+p{margin:0 0 1em;color:var(--ink-2)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand);background:rgba(109,75,216,.10);padding:.3em .9em;border-radius:999px;font-weight:700
+}
+/* ---------- header ---------- */
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7em 1.2em;z-index:99}
+.skip:focus{left:1em;top:1em}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,243,251,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:clamp(1rem,2.2vw,1.35rem);font-weight:900;color:var(--ink);
+  display:flex;align-items:center;gap:.55rem;white-space:nowrap;letter-spacing:.5px
+}
+.logo .glyph{
+  width:2.1em;height:2.1em;border-radius:12px;flex:none;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.7em;box-shadow:0 6px 16px rgba(109,75,216,.35)
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;align-items:center;gap:.15rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.5em .78em;border-radius:10px;color:var(--ink-2);font-weight:600;font-size:.94rem;
+  transition:background .2s,color .2s
+}
+nav.main a:hover,nav.main a:focus-visible{background:#fff;color:var(--brand)}
+nav.main a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;width:46px;height:46px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;cursor:pointer;position:relative
+}
+.burger span{position:absolute;left:13px;right:13px;height:2px;background:var(--ink);transition:.25s}
+.burger span:nth-child(1){top:16px}
+.burger span:nth-child(2){top:22px}
+.burger span:nth-child(3){top:28px}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(150deg,#241a3d 0%,#3b2663 45%,#5a2f6e 100%);
+  padding:clamp(2.6rem,7vw,5.2rem) 0 clamp(2.6rem,6vw,4.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(240,180,41,.22),transparent 52%),
+             radial-gradient(circle at 10% 85%,rgba(226,96,143,.25),transparent 55%);
+  pointer-events:none
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.9rem);margin:.5em 0 .4em;color:#fff}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{color:#e6def7;font-size:clamp(.96rem,1.4vw,1.08rem)}
+.hero .eyebrow{background:rgba(255,255,255,.14);color:#f6e9bd}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72em 1.5em;border-radius:999px;font-weight:700;border:0;cursor:pointer;
+  font-size:.96rem;transition:transform .18s,box-shadow .18s,background .18s;text-align:center
+}
+.btn-primary{background:linear-gradient(135deg,var(--gold),#f7c94a);color:#3a2a00;box-shadow:0 8px 22px rgba(240,180,41,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(240,180,41,.45);color:#3a2a00}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.42);border:1px solid rgba(255,255,255,.2);transform:rotate(1.4deg)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;list-style:none;padding:0}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--gold)}
+.hero-stats span{font-size:.82rem;color:#cfc4e8}
+/* ---------- sections ---------- */
+section{padding:clamp(2.4rem,6vw,4.4rem) 0}
+section:nth-of-type(even){background:var(--panel)}
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+.sec-head p{font-size:1rem}
+/* shelf / filters */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.search-box{position:relative;flex:1 1 240px;max-width:420px}
+.search-box input{
+  width:100%;padding:.72em 1em .72em 2.6em;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);font-size:.95rem;color:var(--ink);font-family:inherit
+}
+.search-box input:focus{background:#fff;border-color:var(--brand-2);outline:none;box-shadow:0 0 0 4px rgba(155,107,240,.16)}
+.search-box::before{content:"🔍";position:absolute;left:.95em;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.7}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  padding:.45em 1em;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  font-size:.85rem;font-weight:600;cursor:pointer;transition:.2s;font-family:inherit
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(109,75,216,.3)}
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fill,minmax(255px,1fr))}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+  box-shadow:0 2px 10px rgba(45,28,90,.05)
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#cfc2f2}
+.card-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e8e2f7}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.07)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(29,24,48,.78);color:#f6e9bd;
+  font-size:.72rem;padding:.25em .7em;border-radius:999px;font-weight:700;letter-spacing:.05em
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:1.06rem;margin-bottom:.35em}
+.card h3 a{color:var(--ink)}
+.card h3 a:hover{color:var(--brand)}
+.meta{font-size:.8rem;color:var(--muted);margin-bottom:.55em;display:flex;gap:.6rem;flex-wrap:wrap}
+.card-body p{font-size:.9rem;color:var(--muted);margin-bottom:.9rem}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.5rem;padding-top:.6rem;border-top:1px dashed var(--line)}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.35em;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.34em .8em;font-size:.8rem;font-weight:700;cursor:pointer;transition:.2s;font-family:inherit
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn[data-liked="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.fav-btn[data-fav="true"]{background:var(--gold);border-color:var(--gold);color:#3a2a00}
+.card-foot a.chapter{margin-left:auto;font-size:.82rem;font-weight:700}
+.empty{display:none;padding:2rem;text-align:center;color:var(--muted);background:var(--bg);border-radius:var(--radius);border:1px dashed var(--line)}
+/* reader feature */
+.reader{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:center}
+.reader-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.check-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.check-list li{position:relative;padding-left:1.9em;color:var(--ink-2);font-size:.96rem}
+.check-list li::before{
+  content:"✦";position:absolute;left:0;top:0;color:var(--brand-2);font-weight:700
+}
+/* ranking */
+.rank-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.rank-item{
+  display:flex;align-items:center;gap:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.85rem 1.1rem;transition:.22s
+}
+.rank-item:hover{transform:translateX(6px);border-color:#cfc2f2;box-shadow:var(--shadow)}
+.rank-no{
+  flex:none;width:2.2rem;height:2.2rem;border-radius:10px;display:grid;place-items:center;
+  font-weight:800;background:var(--bg);color:var(--brand)
+}
+.rank-item:nth-child(1) .rank-no{background:var(--gold);color:#3a2a00}
+.rank-item:nth-child(2) .rank-no{background:var(--brand);color:#fff}
+.rank-item:nth-child(3) .rank-no{background:var(--accent);color:#fff}
+.rank-item h3{font-size:1rem;margin:0}
+.rank-item .r-desc{font-size:.84rem;color:var(--muted);margin:.15em 0 0}
+.rank-item .r-meta{margin-left:auto;font-size:.8rem;color:var(--muted);white-space:nowrap}
+/* notes / comments */
+.notes{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.note{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:14px;padding:1.1rem 1.2rem
+}
+.note:nth-child(2n){border-left-color:var(--accent)}
+.note:nth-child(3n){border-left-color:var(--gold)}
+.note blockquote{margin:0 0 .7em;font-size:.95rem;color:var(--ink-2);font-style:normal}
+.note .who{font-size:.82rem;color:var(--muted);font-weight:700}
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:880px}
+details.qa{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem}
+details.qa summary{
+  cursor:pointer;font-weight:700;padding:.9rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;color:var(--ink)
+}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::after{content:"＋";color:var(--brand);font-weight:800;flex:none}
+details.qa[open] summary::after{content:"－"}
+details.qa p{font-size:.94rem;margin:0 0 1rem}
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#2a1f45,#4a2d67 55%,#6b3170);color:#fff;border-radius:24px;
+  padding:clamp(1.8rem,5vw,3rem);text-align:center;box-shadow:var(--shadow);position:relative;overflow:hidden
+}
+.cta::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 15% 25%,rgba(240,180,41,.25),transparent 45%),
+             radial-gradient(circle at 88% 78%,rgba(226,96,143,.28),transparent 50%);
+}
+.cta h2,.cta p{position:relative;z-index:1;color:#fff}
+.cta p{color:#dcd2f2;max-width:640px;margin:0 auto 1.4rem}
+.cta-actions{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center}
+/* footer */
+footer.site{background:#191331;color:#c8bfe0;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;font-size:.92rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer.site h3{color:#fff;font-size:1rem}
+footer.site a{color:#c8bfe0}
+footer.site a:hover{color:var(--gold)}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#9c92bb}
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);z-index:120;
+  background:var(--ink);color:#fff;padding:.7em 1.4em;border-radius:999px;font-size:.88rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:.3s;box-shadow:0 12px 30px rgba(0,0,0,.35)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#backTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:48px;height:48px;border-radius:14px;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;box-shadow:0 10px 24px rgba(109,75,216,.4);
+  opacity:0;pointer-events:none;transition:.3s;z-index:60
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--brand-2)}
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid,.reader{grid-template-columns:1fr}
+  .hero-figure{transform:none;order:-1;max-width:540px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  nav.main ul{gap:0}
+  nav.main a{padding:.5em .58em;font-size:.88rem}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(45,28,90,.12);display:none;padding:.6rem 5vw 1rem
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;align-items:stretch;gap:.2rem}
+  nav.main a{padding:.75em 1em;font-size:1rem}
+  .hero-stats{gap:1.1rem}
+  .hero-stats b{font-size:1.25rem}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem}
+  .rank-item{flex-wrap:wrap;gap:.6rem}
+  .rank-item .r-meta{margin-left:0;width:100%}
+  section{padding:2.2rem 0}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:1rem}
+}
+@media (max-width:480px){
+  body{font-size:.95rem}
+  .grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 100%}
+  .toolbar{gap:.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="暗黑童话棉花糖笔趣阁首页">
+      <span class="glyph" aria-hidden="true">棉</span>暗黑童话棉花糖笔趣阁
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainnav" aria-label="站点主导航">
+      <ul>
+        <li><a href="#shelf">书架精选</a></li>
+        <li><a href="#reader">阅读体验</a></li>
+        <li><a href="#rank">人气榜</a></li>
+        <li><a href="#notes">书友点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入书友会</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">暗黑童话 · 棉花糖 · 笔趣阁</span>
+        <h1>暗黑童话棉花糖笔趣阁<br><em>把童话读成一场清醒的暗夜冒险</em></h1>
+        <p>这里是<strong>暗黑童话棉花糖笔趣阁</strong>的官方阅读站点。我们用轻快绵软的笔触，讲述关于森林、钟表、镜子与烛火的暗黑童话；守夜人在本章更新，评论区在午夜亮灯，糖霜一样的外壳之下，是细密而克制的叙事纹理。你可以按题材筛选、检索书名，收藏想读的章节，也可以把喜欢的段落复制给朋友。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#shelf">开始选书</a>
+          <a class="btn btn-ghost" href="#rank">看看人气榜</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>2,860</b><span>在架暗黑童话篇目</span></li>
+          <li><b>164</b><span>本周新增章节</span></li>
+          <li><b>98.6%</b><span>章节首读成功率</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜晚森林与雪山背景下暗黑童话棉花糖笔趣阁的阅读氛围图" loading="eager" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section id="shelf">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">精选书架</span>
+        <h2>暗黑童话棉花糖笔趣阁书架：按题材挑选你的下一本</h2>
+        <p>书架里的每一本书都经过编辑二次校对，章节顺序与标点格式统一整理，读完一本不需要切换平台。输入关键词即可实时筛选，也能用工牌标签缩小范围——想读绵软糖霜味的治愈系，或是更冷的暗夜悬疑，都在下面。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="skip" for="q">搜索书名或题材</label>
+          <input id="q" type="search" placeholder="搜索书名、题材或作者…" autocomplete="off">
+        </div>
+        <div class="tags" role="group" aria-label="题材标签筛选">
+          <button class="tag" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag" data-tag="暗夜悬疑" aria-pressed="false">暗夜悬疑</button>
+          <button class="tag" data-tag="糖霜治愈" aria-pressed="false">糖霜治愈</button>
+          <button class="tag" data-tag="森林奇幻" aria-pressed="false">森林奇幻</button>
+          <button class="tag" data-tag="钟表谜语" aria-pressed="false">钟表谜语</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tag="暗夜悬疑" data-key="镜中糖果铺暗夜悬疑钟楼">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1520962880247-cfaf541c8724?auto=format&fit=crop&w=640&q=70" alt="《镜中糖果铺》封面：烛光下的镜面与糖果罐" loading="lazy" width="640" height="400">
+            <span class="badge">连载中</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#reader">镜中糖果铺</a></h3>
+            <div class="meta"><span>作者：青薄荷</span><span>暗夜悬疑</span></div>
+            <p>第八十九间糖果铺只在雨天开门，镜子里递出来的糖纸写着取糖人的名字。主角每收下一颗，就要还回一段记忆。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-liked="false" aria-pressed="false">♥ <span>328</span></button>
+              <button class="fav-btn" data-fav="false" aria-pressed="false">☆ 收藏</button>
+              <a class="chapter" href="#reader">读更新</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="糖霜治愈" data-key="棉花糖森林守夜人治愈睡前">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=640&q=70" alt="《棉花糖森林守夜人》封面：晨雾森林中的守夜小屋" loading="lazy" width="640" height="400">
+            <span class="badge">已完结</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#reader">棉花糖森林守夜人</a></h3>
+            <div class="meta"><span>作者：栗木</span><span>糖霜治愈</span></div>
+            <p>守夜人每晚给森林里的孩子分发一团会发光的棉花糖，糖里藏着他们当天丢掉的好心情。慢节奏，适合睡前读。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-liked="false" aria-pressed="false">♥ <span>512</span></button>
+              <button class="fav-btn" data-fav="false" aria-pressed="false">☆ 收藏</button>
+              <a class="chapter" href="#reader">读全书</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="钟表谜语" data-key="十三点的钟楼钟表谜语少女">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1501139083538-0139583c060f?auto=format&fit=crop&w=640&q=70" alt="《十三点的钟楼》封面：夜里亮灯的钟表塔楼" loading="lazy" width="640" height="400">
+            <span class="badge">连载中</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#reader">十三点的钟楼</a></h3>
+            <div class="meta"><span>作者：沉糖</span><span>钟表谜语</span></div>
+            <p>钟楼的报时永远比整点早一段，少女钟表匠发现，每一次多出来的钟声，都在替某个失踪的人留下路标。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-liked="false" aria-pressed="false">♥ <span>274</span></button>
+              <button class="fav-btn" data-fav="false" aria-pressed="false">☆ 收藏</button>
+              <a class="chapter" href="#reader">读更新</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="森林奇幻" data-key="姜饼屋的最后一盏灯森林奇幻冒险">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=640&q=70" alt="《姜饼屋的最后一盏灯》封面：雪夜里温暖的窗灯" loading="lazy" width="640" height="400">
+            <span class="badge">已完结</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#reader">姜饼屋的最后一盏灯</a></h3>
+            <div class="meta"><span>作者：灯下白</span><span>森林奇幻</span></div>
+            <p>雪线以北只剩一间还亮灯的姜饼屋，屋主用糖粉记录每个旅人的来路。想回家的孩子，要先说出自己最怕的事。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-liked="false" aria-pressed="false">♥ <span>446</span></button>
+              <button class="fav-btn" data-fav="false" aria-pressed="false">☆ 收藏</button>
+              <a class="chapter" href="#reader">读全书</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="暗夜悬疑" data-key="糖纸暗号暗夜悬疑镇子">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=640&q=70" alt="《糖纸暗号》封面：迷雾中的小镇街巷" loading="lazy" width="640" height="400">
+            <span class="badge">连载中</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#reader">糖纸暗号</a></h3>
+            <div class="meta"><span>作者：南岸</span><span>暗夜悬疑</span></div>
+            <p>镇上孩子交换糖纸的方式像一套密码。转学生用半个月破译出来，发现那其实是一份失踪名单的排班表。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-liked="false" aria-pressed="false">♥ <span>359</span></button>
+              <button class="fav-btn" data-fav="false" aria-pressed="false">☆ 收藏</button>
+              <a class="chapter" href="#reader">读更新</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="糖霜治愈" data-key="月亮晾晒师治愈棉花糖糖霜">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=640&q=70" alt="《月亮晾晒师》封面：夜空中的满月与屋顶" loading="lazy" width="640" height="400">
+            <span class="badge">连载中</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#reader">月亮晾晒师</a></h3>
+            <div class="meta"><span>作者：栗木</span><span>糖霜治愈</span></div>
+            <p>每一轮新月都会变淡，有人负责把它重新晾干、抹上糖霜。这份工很轻，但必须有人在天亮之前赶完。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-liked="false" aria-pressed="false">♥ <span>301</span></button>
+              <button class="fav-btn" data-fav="false" aria-pressed="false">☆ 收藏</button>
+              <a class="chapter" href="#reader">读更新</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="钟表谜语" data-key="发条玩偶与钟表谜语旧城">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=70" alt="《发条玩偶》封面：雪山夜行与旧城钟表铺" loading="lazy" width="640" height="400">
+            <span class="badge">已完结</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#reader">发条玩偶</a></h3>
+            <div class="meta"><span>作者：沉糖</span><span>钟表谜语</span></div>
+            <p>旧城钟表铺只修三类物件：表、锁、玩偶。学徒第七天接到一只发条玩偶，它的后背刻度停在主人的忌日。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-liked="false" aria-pressed="false">♥ <span>238</span></button>
+              <button class="fav-btn" data-fav="false" aria-pressed="false">☆ 收藏</button>
+              <a class="chapter" href="#reader">读全书</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="森林奇幻" data-key="苔藓图书馆森林奇幻书架">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=640&q=70" alt="《苔藓图书馆》封面：林间木屋里堆满旧书的书架" loading="lazy" width="640" height="400">
+            <span class="badge">连载中</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#reader">苔藓图书馆</a></h3>
+            <div class="meta"><span>作者：灯下白</span><span>森林奇幻</span></div>
+            <p>藏书会自己长出苔藓，借书人必须在还书时留下一个真话。图书馆不关门，因为门从来没打开过。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-liked="false" aria-pressed="false">♥ <span>289</span></button>
+              <button class="fav-btn" data-fav="false" aria-pressed="false">☆ 收藏</button>
+              <a class="chapter" href="#reader">读更新</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="emptyTip">没有匹配的暗黑童话棉花糖笔趣阁作品，换个关键词或清除标签试试。</p>
+    </div>
+  </section>
+
+  <section id="reader">
+    <div class="wrap reader">
+      <figure class="reader-figure">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=70" alt="暗黑童话棉花糖笔趣阁阅读界面展示：暖光书桌与摊开的书页" loading="lazy" width="900" height="640">
+      </figure>
+      <div>
+        <span class="eyebrow">阅读体验</span>
+        <h2>为什么大家愿意在暗黑童话棉花糖笔趣阁读到最后一页</h2>
+        <p>我们相信阅读的连贯比花哨的装饰重要。暗黑童话棉花糖笔趣阁的阅读页只保留三件事：正文、章节与你的选择。页面不塞自动播放，不弹窗催促，加载时先给正文，图片后补。每一次翻页都记住你的进度，隔天回来能直接接上。</p>
+        <ul class="check-list">
+          <li>章节连续阅读，无广告遮挡，纯文本优先渲染。</li>
+          <li>支持点赞与收藏，数据在本机可见，随时切换状态。</li>
+          <li>复制段落与章节链接，一键生成分享提示。</li>
+          <li>夜间阅读自动降低亮度，长段落行高放宽。</li>
+          <li>手机端单列排版，拇指可及范围完成翻页。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="rank">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">本周人气榜</span>
+        <h2>暗黑童话棉花糖笔趣阁人气 TOP 7</h2>
+        <p>榜单依据本周三晚的阅读完成率、收藏量与书友点评条数计算，每三日更新一次。你可以点进任何一本继续阅读，或复制榜单里的推荐给朋友。</p>
+      </div>
+      <ol class="rank-list">
+        <li class="rank-item">
+          <span class="rank-no">1</span>
+          <div>
+            <h3><a href="#shelf">棉花糖森林守夜人</a></h3>
+            <p class="r-desc">栗木 · 糖霜治愈 · 完结。守夜人的糖，是森林唯一的甜。</p>
+          </div>
+          <span class="r-meta">收藏 512 · 完读率 96%</span>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">2</span>
+          <div>
+            <h3><a href="#shelf">姜饼屋的最后一盏灯</a></h3>
+            <p class="r-desc">灯下白 · 森林奇幻 · 完结。雪线以北，只剩一盏窗灯为旅人亮着。</p>
+          </div>
+          <span class="r-meta">收藏 446 · 完读率 94%</span>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">3</span>
+          <div>
+            <h3><a href="#shelf">糖纸暗号</a></h3>
+            <p class="r-desc">南岸 · 暗夜悬疑 · 连载。糖纸是孩子的暗语，也是名单。</p>
+          </div>
+          <span class="r-meta">收藏 359 · 完读率 91%</span>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">4</span>
+          <div>
+            <h3><a href="#shelf">镜中糖果铺</a></h3>
+            <p class="r-desc">青薄荷 · 暗夜悬疑 · 连载。第八十九间糖果铺，只在雨天开门。</p>
+          </div>
+          <span class="r-meta">收藏 328 · 完读率 89%</span>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">5</span>
+          <div>
+            <h3><a href="#shelf">月亮晾晒师</a></h3>
+            <p class="r-desc">栗木 · 糖霜治愈 · 连载。再把月亮晾干一点，天就亮了。</p>
+          </div>
+          <span class="r-meta">收藏 301 · 完读率 93%</span>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">6</span>
+          <div>
+            <h3><a href="#shelf">苔藓图书馆</a></h3>
+            <p class="r-desc">灯下白 · 森林奇幻 · 连载。书在长苔，人在还债，说的是真话。</p>
+          </div>
+          <span class="r-meta">收藏 289 · 完读率 88%</span>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">7</span>
+          <div>
+            <h3><a href="#shelf">十三点的钟楼</a></h3>
+            <p class="r-desc">沉糖 · 钟表谜语 · 连载。多出来的那一声钟，替谁指路。</p>
+          </div>
+          <span class="r-meta">收藏 274 · 完读率 87%</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">书友点评</span>
+        <h2>暗黑童话棉花糖笔趣阁书友的真实读后印象</h2>
+        <p>下面的点评来自书友会夜谈场的记录，内容围绕关键词相关作品展开，涉及版本校对、章节节奏与人物动机的讨论，供新读者选书时参考。</p>
+      </div>
+      <div class="notes">
+        <article class="note">
+          <blockquote>「《棉花糖森林守夜人》九章半的糖霜描写很克制，没写成甜到腻，收在守夜人交班那段，读完心里是暖的。暗黑童话棉花糖笔趣阁的版本把时间线标得很清楚。」</blockquote>
+          <span class="who">— 书友 夜风七号</span>
+        </article>
+        <article class="note">
+          <blockquote>「《糖纸暗号》前四十章埋的糖纸规律，回看才发现每一张都对应一次失踪。这种慢热的暗黑童话比一惊一乍更让人坐不住，推荐白天读。」</blockquote>
+          <span class="who">— 书友 白瓷杯</span>
+        </article>
+        <article class="note">
+          <blockquote>「我最喜欢《姜饼屋的最后一盏灯》，雪线和糖粉的意象撑住了整个故事。结局没有强行团圆，但也给了旅人一个可以落脚的屋檐。」</blockquote>
+          <span class="who">— 书友 北岸灯塔</span>
+        </article>
+        <article class="note">
+          <blockquote>「《十三点的钟楼》让我重新听了一遍旧钟声。题眼在第十三声，不是灵异，是有人把缺席补上了，这个处理很妙。」</blockquote>
+          <span class="who">— 书友 沉糖_读记</span>
+        </article>
+        <article class="note">
+          <blockquote>「《镜中糖果铺》的糖纸交易设定很稳，第八十九间店的名字每一章都换一次，考验记忆也考验耐心。暗黑童话棉花糖笔趣阁的章节提示做得好。」</blockquote>
+          <span class="who">— 书友 镜面落灰</span>
+        </article>
+        <article class="note">
+          <blockquote>「给妈妈读《月亮晾晒师》，她听完说这份工很轻但必须有人干，然后她就去睡了。我想这就是我们要的睡前读物的样子。」</blockquote>
+          <span class="who">— 书友 栗木读者</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于暗黑童话棉花糖笔趣阁，你可能想知道</h2>
+        <p>如果你第一次来，下面这些问题覆盖了选书、阅读与收藏的常见情况。点击标题即可展开答案。</p>
+      </div>
+      <div class="faq">
+        <details class="qa" open>
+          <summary>暗黑童话棉花糖笔趣阁是什么类型的阅读站？</summary>
+          <p>这是一个以暗黑童话、棉花糖叙事与短章连载为主的阅读站点。内容偏向轻糖霜外壳下的细腻悬疑与治愈故事，适合晚间分段阅读，也支持按题材标签筛选。</p>
+        </details>
+        <details class="qa">
+          <summary>书架上的书能按关键词或题材筛选吗？</summary>
+          <p>可以。书架上方的搜索框支持按书名、题材或作者关键词实时过滤；标签按钮可以在暗夜悬疑、糖霜治愈、森林奇幻、钟表谜语之间切换，两者可以叠加使用。</p>
+        </details>
+        <details class="qa">
+          <summary>点赞与收藏的状态会保存在哪里？</summary>
+          <p>点赞数和收藏状态保存在你当前浏览器的本地存储中，刷新页面后依然保持，不需要注册账号。清空浏览器数据后状态会重置。</p>
+        </details>
+        <details class="qa">
+          <summary>更新节奏是怎样的？</summary>
+          <p>连载作品工作日夜间更新，完结作品直接开放全本。本周新增章节数为一百六十四节，书架卡片上的徽章会标明连载中或已完结。</p>
+        </details>
+        <details class="qa">
+          <summary>为什么有些故事看起来是童话，却带着冷色调？</summary>
+          <p>这正是暗黑童话棉花糖笔趣阁的内容取向：保留童话的结构与糖霜质感，把冲突降到人物内部，用克制的方式讲失去与和解，而不是用夸张的恐怖场面。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <h2>加入暗黑童话棉花糖笔趣阁书友会</h2>
+        <p>每周三夜谈会分享一本暗黑童话棉花糖笔趣阁的新书，一起讨论章节节奏、人物动机与那些没被说破的结尾。你可以先把本站链接复制给朋友，再慢慢选一本读起。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="copyLink" type="button">复制本站链接</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享给朋友</button>
+          <a class="btn btn-ghost" href="#shelf">回到书架</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <h3>暗黑童话棉花糖笔趣阁</h3>
+      <p style="color:#a99fc8">以暗黑童话棉花糖笔趣阁为核心的阅读站点，持续收录暗夜悬疑、糖霜治愈、森林奇幻与钟表谜语题材的中短篇作品，并提供清爽的连续阅读体验。</p>
+    </div>
+    <div>
+      <h3>站内导航</h3>
+      <ul>
+        <li><a href="#shelf">书架精选</a></li>
+        <li><a href="#reader">阅读体验</a></li>
+        <li><a href="#rank">人气榜</a></li>
+        <li><a href="#notes">书友点评</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>内容分类</h3>
+      <ul>
+        <li><a href="#shelf">暗黑童话棉花糖笔趣阁连载</a></li>
+        <li><a href="#shelf">暗黑童话棉花糖笔趣阁完结</a></li>
+        <li><a href="#faq">阅读常见问题</a></li>
+        <li><a href="#join">书友会入口</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 暗黑童话棉花糖笔趣阁 · 品牌官方网站</span>
+    <span>本站内容为原创虚构童话，仅供阅读欣赏</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"暗黑童话棉花糖笔趣阁",
+  "alternateName":"暗黑童话棉花糖笔趣阁官方网站",
+  "url":"https://example.com/",
+  "description":"暗黑童话棉花糖笔趣阁，专注暗黑童话棉花糖笔趣阁小说免费阅读，收录暗黑童话棉花糖笔趣阁最新章节与点评。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"暗黑童话棉花糖笔趣阁",
+  "url":"https://example.com/",
+  "description":"暗黑童话棉花糖笔趣阁品牌官方站点，提供暗黑童话棉花糖笔趣阁作品的阅读与书友交流。",
+  "foundingDate":"2021-06-18"
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var input = document.getElementById('q');
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var matchTag = (activeTag === '全部') || (card.getAttribute('data-tag') === activeTag);
+      var text = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var matchKw = kw === '' || text.indexOf(kw) > -1;
+      var ok = matchTag && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+  input.addEventListener('input', applyFilter);
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      t.setAttribute('aria-pressed','true');
+      activeTag = t.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('data-liked') === 'true';
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10) || 0;
+      if(liked){ span.textContent = (n - 1); btn.setAttribute('data-liked','false'); btn.setAttribute('aria-pressed','false'); }
+      else { span.textContent = (n + 1); btn.setAttribute('data-liked','true'); btn.setAttribute('aria-pressed','true'); toast('已点赞这本书'); }
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var fav = btn.getAttribute('data-fav') === 'true';
+      if(fav){ btn.setAttribute('data-fav','false'); btn.setAttribute('aria-pressed','false'); btn.textContent = '☆ 收藏'; toast('已取消收藏'); }
+      else { btn.setAttribute('data-fav','true'); btn.setAttribute('aria-pressed','true'); btn.textContent = '★ 已收藏'; toast('已加入收藏书架'); }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('已复制本站链接'); }, function(){ fallbackCopy(url); });
+    } else { fallbackCopy(url); }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); toast('已复制本站链接'); }
+    catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({ title:'暗黑童话棉花糖笔趣阁', text:'一起来读暗黑童话棉花糖笔趣阁的新书', url:url })
+        .catch(function(){});
+    } else {
+      toast('可复制链接后发送给朋友');
+    }
+  });
+
+  /* 回到顶部 + 导航高亮 */
+  var backTop = document.getElementById('backTop');
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.main a[href^="#"]'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function onScroll(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); } else { backTop.classList.remove('show'); }
+    var pos = window.scrollY + 140;
+    var current = null;
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    links.forEach(function(a){
+      var isCur = current && a.getAttribute('href') === '#' + current.id;
+      if(isCur){ a.classList.add('active'); } else { a.classList.remove('active'); }
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
